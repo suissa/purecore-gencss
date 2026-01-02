@@ -2,7 +2,7 @@
 
 Biblioteca opinativa de utilitários CSS e geração de estilos.
 
-O **gencss** (anteriormente `suissa-ops`) é uma ferramenta desenhada para impor consistência e agilidade no desenvolvimento frontend. Diferente de frameworks agnósticos, o gencss é **opinativo**: ele fornece um sistema de design pré-definido (mas configurável) de macros para layout, espaçamento, tipografia e componentes visuais de alto impacto.
+O **gencss** é uma ferramenta desenhada para impor consistência e agilidade no desenvolvimento frontend. Diferente de frameworks agnósticos, o gencss é **opinativo**: ele fornece um sistema de design pré-definido (mas configurável) de macros para layout, espaçamento, tipografia e componentes visuais de alto impacto.
 
 Seu objetivo é reduzir a carga cognitiva de estilização, oferecendo atalhos semânticos e visuais poderosos.
 
