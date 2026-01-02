@@ -1,0 +1,12 @@
+{
+  "extends": "base",
+  "rules": [
+    {
+      "id": "cta-requires-glow",
+      "description": "Em ecommerce, CTAs devem usar btn-glow",
+      "check": "requires",
+      "target": "btn-suissa",
+      "requires": ["btn-glow"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "gencss",
+  "version": "0.1.0",
+  "description": "CSS macros utilitárias (flex, spacing, cards, buttons, gradients) + CLI + Tailwind plugin.",
+  "bin": {
+    "gencss": "bin/gencss.js"
+  },
+  "main": "generated.css",
+  "scripts": {
+    "generate": "node generator/generateOps.js"
+  },
+  "keywords": [
+    "css",
+    "utility",
+    "tailwind",
+    "cli",
+    "suissa"
+  ],
+  "author": "suissAI",
+  "license": "CEL"
+}

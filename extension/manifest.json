@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Suissa Style Inspector",
+  "version": "0.1.0",
+  "description": "Inspector de macros suissa-ops (flex-center, card-glass, text-gradient...) em qualquer p\u00e1gina.",
+  "permissions": [],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Ativar Suissa Style Inspector"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content-script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

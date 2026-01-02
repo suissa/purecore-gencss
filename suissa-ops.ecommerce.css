@@ -1,0 +1,163 @@
+.flex-center {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.flex-center-x {
+  display:flex;
+  justify-content:center;
+}
+
+.flex-center-y {
+  display:flex;
+  align-items:center;
+}
+
+.flex-col-center {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.py-section {
+  padding-top:4rem;
+  padding-bottom:4rem;
+}
+
+.p-center {
+  padding:2rem;
+}
+
+.mx-auto-hard {
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+
+.px-soft {
+  padding-left:1rem;
+  padding-right:1rem;
+}
+
+.py-soft {
+  padding-top:1rem;
+  padding-bottom:1rem;
+}
+
+.px-hard {
+  padding-left:2rem;
+  padding-right:2rem;
+}
+
+.py-hard {
+  padding-top:1rem;
+  padding-bottom:1rem;
+}
+
+.card-glass {
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+  border-radius:1rem;
+  border:1px solid rgba(255,255,255,0.15);
+  padding:1.5rem;
+}
+
+.card-shadow-strong {
+  box-shadow:0 10px 25px rgba(0,0,0,0.25),0 5px 10px rgba(0,0,0,0.15);
+  border-radius:1rem;
+  padding:1.5rem;
+}
+
+.card-glass-strong {
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+  border-radius:1rem;
+  padding:1.5rem;
+  border:1px solid rgba(255,255,255,0.15);
+  box-shadow:0 10px 25px rgba(0,0,0,0.25),0 5px 10px rgba(0,0,0,0.15);
+}
+
+.btn-base {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.5rem;
+  padding:.6rem 1.4rem;
+  font-weight:600;
+  border-radius:.6rem;
+  cursor:pointer;
+  transition:.2s ease;
+  user-select:none;
+}
+
+.btn-suissa {
+}
+
+.btn-glow {
+  background:#0f0f0f;
+  color:white;
+  box-shadow:0 0 20px rgba(80,120,255,0.5);
+}
+
+.btn-outline-clean {
+  border:1px solid rgba(255,255,255,0.4);
+  background:transparent;
+  color:white;
+}
+
+.text-gradient {
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  background-image:linear-gradient(var(--suissa-angle, to right), var(--suissa-from), var(--suissa-to));
+}
+
+.text-gradient-from-blue {
+  --suissa-from:#4aa3ff;
+}
+
+.text-gradient-from-purple {
+  --suissa-from:#8b5cf6;
+}
+
+.text-gradient-from-pink {
+  --suissa-from:#ec4899;
+}
+
+.text-gradient-from-orange {
+  --suissa-from:#f97316;
+}
+
+.text-gradient-to-indigo {
+  --suissa-to:#0037c5;
+}
+
+.text-gradient-to-blue {
+  --suissa-to:#1d4ed8;
+}
+
+.text-gradient-to-rose {
+  --suissa-to:#e11d48;
+}
+
+.text-gradient-to-amber {
+  --suissa-to:#f59e0b;
+}
+
+.text-gradient-right {
+  --suissa-angle:to right;
+}
+
+.text-gradient-left {
+  --suissa-angle:to left;
+}
+
+.text-gradient-top {
+  --suissa-angle:to top;
+}
+
+.text-gradient-btm {
+  --suissa-angle:to bottom;
+}
+

@@ -1,0 +1,11 @@
+{
+  "extends": "base",
+  "rules": [
+    {
+      "id": "section-spacing-too-small",
+      "description": "Landing exige py-section ou maior",
+      "check": "one-of",
+      "requires-one-of": ["py-section"]
+    }
+  ]
+}

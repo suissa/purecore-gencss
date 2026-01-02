@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "id": "conflicting-flex-center",
+      "description": "flex-center não pode coexistir com items-start/items-end",
+      "check": "conflict",
+      "conflicts": ["items-start", "items-end"],
+      "target": "flex-center"
+    },
+    {
+      "id": "gradient-missing-base",
+      "description": "text-gradient-from/to-* requer text-gradient",
+      "check": "requires-base",
+      "base": "text-gradient",
+      "patterns": ["text-gradient-from-", "text-gradient-to-"]
+    },
+    {
+      "id": "incomplete-gradient",
+      "description": "text-gradient requer pelo menos um from/to",
+      "check": "gradient-complete"
+    },
+    {
+      "id": "btn-suissa-requires-base",
+      "description": "btn-suissa requer btn-base",
+      "check": "requires",
+      "target": "btn-suissa",
+      "requires": ["btn-base"]
+    }
+  ]
+}
